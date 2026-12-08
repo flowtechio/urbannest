@@ -140,6 +140,10 @@ export default function App() {
             <a href={PHONE_TEL} className="btn btn-primary">Call Now</a>
             <a href={WHATSAPP} target="_blank" rel="noreferrer" className="btn btn-outline-dark">WhatsApp Us</a>
           </div>
+          <div className="hero-cta" aria-label="Follow Urban Nest on social media">
+            <a href="https://www.facebook.com/syedayaz.ayaz.18" target="_blank" rel="noreferrer" className="btn btn-outline-dark">Facebook</a>
+            <a href="https://www.instagram.com/syedayaz.electrician" target="_blank" rel="noreferrer" className="btn btn-outline-dark">Instagram</a>
+          </div>
         </div>
       </section>
 
